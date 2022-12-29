@@ -15,7 +15,7 @@ Some tips for using LUCI are listed below. To gain more ideas on what you can as
 
 4. One word may be enough. If you’re looking for general information on a concept, person, location etc., simply typing its name may be sufficient.
 
-5. Remember that LUCI is still learning, and new questions may take some time to be answered. If you have a question that LUCI does not yet know how to answer, you can help by providing feedback on the answer that is given. Please use the #feedback thread on discord for this purpose. Regular contributors will be rewarded!
+5. Remember that LUCI is still learning, and new questions may take some time to be answered. If you have a question that LUCI does not yet know how to answer, you can help by providing feedback on the answer that is given. Please use the #feedback thread on [discord](https://discord.gg/mC4KVYfa) for this purpose. Regular contributors will be rewarded!
 
 6. Ask for what you want. Do you want an analysis with reasoning, or a final conclusion? Maybe you want examples and analogies to help you understand better. Whatever it is, feel free to ask.
 
