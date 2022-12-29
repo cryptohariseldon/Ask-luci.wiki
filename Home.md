@@ -5,3 +5,4 @@ This WIKI contains information about:
 2. Question creation guide (for search-to-earn)
 3. Known limitations
 4. Roadmap and progress
+5. LUCI Credits - Token Economics 
