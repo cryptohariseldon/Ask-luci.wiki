@@ -5,7 +5,7 @@ LUCI is a very versatile tool, that users have been utilising for an amazing arr
 
 LUCI is intelligent in a manner that is comparable to a human being. Thus, it has the capability to follow instructions and implied suggestions within a query just like a human - within the technical limitations of answer size and memory. Think of how you would ask another human that question, then try it on LUCI!
 
-Some tips for using LUCI are listed below. To gain more ideas on what you can ask LUCI and the kind of answers to expect, we recommend checking out the examples thread on [reddit](https://www.reddit.com/r/askluci/comments/zy279g/interesting_answers_thread/?utm_source=share&utm_medium=web2x&context=3) & discord , which are updated in real time by users with interesting questions and responses!
+Some tips for using LUCI are listed below. To gain more ideas on what you can ask LUCI and the kind of answers to expect, we recommend checking out the examples thread on [reddit](https://www.reddit.com/r/askluci/comments/zy279g/interesting_answers_thread/?utm_source=share&utm_medium=web2x&context=3) & [discord](https://discord.gg/mC4KVYfa) , which are updated in real time by users with interesting questions and responses!
 
 1. Use LUCI when you need a quick, reliable answer to a question. Keep your questions clear and concise, so that LUCI can understand and provide the best answer possible. 
 
