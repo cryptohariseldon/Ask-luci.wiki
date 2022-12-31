@@ -18,7 +18,7 @@ Reward Tokens per query - L1 | 10 | 5 | 2.5 | 1.25 | 0.625 | 0.3125 | 0.15625 | 
 Reward Tokens per query - L2 | 25 | 12.5 | 6.25 | 3.125 | 1.5625 | 0.78125 | 0.390625 | 0.1953125 | 0.09765625 | 0.048828125 |  
 Total queries in phase | 100,000,000 | 200,000,000 | 400,000,000 | 800,000,000 | 1,600,000,000 | 3,200,000,000 | 6,400,000,000 | 12,800,000,000 | 25,600,000,000 | 51,200,000,000 | 102,300,000,000
 
-
+Token earnings halve after the issuance of 10B tokens, until the total supply of 100B tokens is reached. The token minting process is designed to provide rewards for the collection of ~102B, unique & useful question answer pairs.
 
 Questions are divided into two levels:
 
