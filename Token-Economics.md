@@ -22,18 +22,16 @@ The protocol starts with zero pre-mined tokens. “Mining” in LUCI terms is th
 
 
 
+## Reward Distribution Phases
 
-  |   |   |   |   |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-  | Stage 0 | Stage 1 | Stage 2 | Stage 3 | Stage 4 | Stage 5 | Stage 6 | Stage 7 | Stage 8 | Stage 9
-Number of Tokens Minted | 1 - 10000000000 | 10000000001 - 20000000000 | 20000000001 - 30000000000 | 30000000001 - 40000000000 | 40000000001 - 50000000000 | 50000000001 - 60000000000 | 60000000001 - 70000000000 | 70000000001 - 80000000000 | 80000000001 - 90000000000 | 90000000001 - 100000000000
-Rewards per query |   |   |   |   |   |   |   |   |   |  
-L1 | 10 | 5 | 2.5 | 1.25 | 0.625 | 0.3125 | 0.15625 | 0.078125 | 0.0390625 | 0.01953125
-L2 | 20 | 10 | 5 | 2.5 | 1.25 | 0.625 | 0.3125 | 0.15625 | 0.078125 | 0.0390625
-L3 | 30 | 15 | 7.5 | 3.75 | 1.875 | 0.9375 | 0.46875 | 0.234375 | 0.1171875 | 0.05859375
+  | Stage 0 | Stage 1 | Stage 2 | Stage 3 | Stage 4 | Stage 5 | Stage 6 | Stage 7 | Stage 8 | Stage 9 | Sum across stages
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Number of Tokens Minted | 1 - 10000000000 | 10000000001 - 20000000000 | 20000000001 - 30000000000 | 30000000001 - 40000000000 | 40000000001 - 50000000000 | 50000000001 - 60000000000 | 60000000001 - 70000000000 | 70000000001 - 80000000000 | 80000000001 - 90000000000 | 90000000001 - 100000000000 | 100,000,000,000
+Reward Tokens per query - L1 | 10 | 5 | 2.5 | 1.25 | 0.625 | 0.3125 | 0.15625 | 0.078125 | 0.0390625 | 0.01953125 |  
+Reward Tokens per query - L2 | 25 | 12.5 | 6.25 | 3.125 | 1.5625 | 0.78125 | 0.390625 | 0.1953125 | 0.09765625 | 0.048828125 |  
+Total queries in phase | 100,000,000 | 200,000,000 | 400,000,000 | 800,000,000 | 1,600,000,000 | 3,200,000,000 | 6,400,000,000 | 12,800,000,000 | 25,600,000,000 | 51,200,000,000 | 102,300,000,000
 
-
-
+Token earnings halve after the issuance of 10B tokens, until the total supply of 100B tokens is reached. The token minting process is designed to provide rewards for the collection of ~102B, unique & useful question answer pairs.
 
 
 The halving model is linked to the number of tokens minted so far - so early participants can get rewarded exponentially more in LUCI terms - as their contribution to the training data is the most vital. However, in monetary terms, rewards may stay stable or even increase - as the dataset size grows, the value of the protocol, and hence the per token price, is also likely to increase.
