@@ -8,8 +8,8 @@ LUCI QA is built using a fine tuned model from the GPT3.5 series, and thus the u
 
 ### Q: Will you offer multi-turn conversation capabilities in the future?
 We intend to introduce multi-turn conversational abilities as a paid service in the future. This version (LUCI AI assistant) will also have additional features not found in chatgpt, such as:
-Ability to remember all your conversation history, not just the last 4000 words.
-Ability to reference and read outside material of arbitrary length- to be a more informed and useful personal assistant by training on information that is relevant to your profession/interests.  
+* Ability to remember all your conversation history, not just the last 4000 words.
+* Ability to reference and read outside material of arbitrary length- to be a more informed and useful personal assistant by training on information that is relevant to your profession/interests.  
 
 
 ### Q: Can LUCI write code?
