@@ -1,5 +1,5 @@
 ### Q: What tech does this use?
-LUCI is built on a custom fine tuned GPT3 model, trained on over 20 million QA pairs.
+LUCI is built on a custom fine tuned GPT3 model, trained on over 10 million QA pairs.
 
 ### Q: How does this differ from chatGPT/Regular GPT3?  
 LUCI QA is built using a fine tuned model from the GPT3.5 series, and thus the underlying architecture is the same as ChatGPT. It is trained on over 10M question-answer pairs, and focuses on accurate question answering rather than creative generation. Therefore, there are a few key differences:
