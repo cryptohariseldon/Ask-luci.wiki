@@ -1,4 +1,3 @@
-# Tokenomics
 
 # Performance Bootstrapping
 
