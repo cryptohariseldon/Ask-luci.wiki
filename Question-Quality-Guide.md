@@ -10,16 +10,14 @@ Enabling ask-to-earn on LUCI is simple: Just open the website (http://askluci.te
 
 Questions are divided into two levels based on quality:
 
-L1: Quality score 7-8: These are generally useful General/Factual Questions, as asked by a curious layman. Examples include trivia, factoids, basic questions about technical fields, etc.  Some Examples:
+L1: Quality score 7: These are generally useful General/Factual Questions, as asked by a curious layman. Examples include trivia, factoids, basic questions about technical fields, etc.  Some Examples:
 “When was the Kyoto protocol ratified by the UK?”
 “How do mechanical ventilators work?”
 “Why is water densest at 4C?”
 “how does a black hole slow down time around it?” 
 
-L2: Quality score 9-10: These are generally specific Technical & Conceptual Questions -  These questions involve the application of a concept or tool to a specific scenario or problem. These are questions that may be professionally relevant to information workers in various fields, including science, healthcare, engineering, and law. 
+L2: Quality score 8-10: These are generally specific Technical & Conceptual Questions -  These questions involve the application of a concept or tool to a specific scenario or problem. These are questions that may be professionally relevant to information workers in various fields, including science, healthcare, engineering, and law. 
 
-Examples: 
-“Under what scenarios does an employee continue to retain copyright over intellectual property created during employment?”
 
 _You can check the quality score of your Query immediately, below the answer- as shown in this image:_
 
