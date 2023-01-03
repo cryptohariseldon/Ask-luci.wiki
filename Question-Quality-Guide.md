@@ -24,6 +24,7 @@ Examples: 
 “Under what scenarios does an employee continue to retain copyright over intellectual property created during employment?”
 
 You can check the quality score of your question immediately, below the answer, as shown in this image. 
+<img width="886" alt="Screenshot 2023-01-04 at 4 17 42 am" src="https://user-images.githubusercontent.com/94794338/210454088-c081f11c-f251-44c8-a404-7da97e386efd.png">
 
 
 
