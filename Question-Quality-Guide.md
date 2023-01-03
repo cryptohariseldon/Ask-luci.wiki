@@ -10,27 +10,35 @@ Enabling this is simple: Just open the website in a MetaMask enabled browser - i
 
 
 
-Questions are divided into two levels:
+Questions are divided into two levels based on quality:
 
-L1: General/Factual Questions - These are any question about a specific fact that do not require expertise or training to ask or answer. Examples include trivia, factoids, basic questions about technical fields, etc. Examples:
+L1: Quality score 7-8: These are generally useful General/Factual Questions, as asked by a curious layman. Examples include trivia, factoids, basic questions about technical fields, etc.  Some Examples:
 “When was the Kyoto protocol ratified by the UK?”
 “How do mechanical ventilators work?”
 “Why is water densest at 4C?”
 “how does a black hole slow down time around it?” 
 
-L2: Technical/Conceptual Questions -  These questions involve the application of a concept or tool to a specific scenario or problem. These are questions that may be professionally relevant to information workers in various fields, including science, healthcare, engineering, and law. A good way to find these questions is to ask the actual questions you may encounter at work in any of these fields.  
+L2: Quality score 9-10: These are generally specific Technical & Conceptual Questions -  These questions involve the application of a concept or tool to a specific scenario or problem. These are questions that may be professionally relevant to information workers in various fields, including science, healthcare, engineering, and law. 
+
 Examples: 
 “Under what scenarios does an employee continue to retain copyright over intellectual property created during employment?”
 
+You can check the quality score of your question immediately, below the answer, as shown in this image. 
 
-## Recommended Methods  ##  for Question Creation
+
+
+Note that the quality score AND uniqueness of your question will determine your final payout. Questions that have been asked before by any user are not eligible for rewards; it is recommended that you focus on unique questions.
+
+## Recommended Methods    for Question Creation
+
 General Questions - 
  We recommend using reference material, such as books, wikipedia, encycopedieas etc. You may pick an area that interests you. Frame questions around various relevant and interesting facts found about any item/concept/place/thing of general relevance.   If you understand the underlying concept matter well, it is recommended that you ask questions that require a deep understanding of eg. an entire paragraph or concept, rather than a simple fact - your question might then qualify as a technical question, which could significantly boost your rewards!  Technical Questions -  Technical/Conceptual Questions - Leverage your expertise in a topic. Ask questions that are intricately tied to whatever you’ve specifically been working on, to have higher chances that your question is unique. You may also include ancillary questions that come to mind in your subject of expertise, even if it is not directly applicable to your work at the moment. 
 
 You may also use various reference materials, such as white papers, scientific literature etc. to assist you in drafting queries. Note that the question should be legible, and be viewed as a useful question to ask, to an expert in the field. Avoid asking irrelevant questions that do not further understanding of the topic on hand.
 
 ### Rating criteria:
-Each query is given an instant usefulness score. To be eligible for rewards, each query must meet three conditions.  1. Must have an automatically assigned usefulness score of above 6 (7-10).
+Each query is given an instant usefulness score. To be eligible for rewards, each query must meet three conditions.  
+1. Must have an automatically assigned usefulness score of above 6 (7-10). This further falls under two levels as explained above.
 2. Must be Novel - I.e. question must unique across our database (semantic variations do not make a question novel).
 3. Must be non-spammy (any attempts to game the system may fall under this category).
  In addition, a classifier is used to classify each query as general/factual or technical/conceptual, for calculating the reward multiplier.
