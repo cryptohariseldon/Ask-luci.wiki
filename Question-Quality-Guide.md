@@ -6,7 +6,7 @@ Unlike any other search engine, on LUCI you get rewarded with tokens for every q
 
 Enabling this is simple: Just open the website in a MetaMask enabled browser - it will automatically prompt you to connect your metamask wallet. That's it! You can now start asking questions, and they will count against your address for token earnings! 
 
-*Note: Information Mining is now LIVE, as of 11:00 pm GMT, January 3, 2022.* 
+**Note: Information Mining is now LIVE, as of 11:00 pm GMT, January 3, 2022.**
 
 
 
