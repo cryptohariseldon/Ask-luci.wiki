@@ -33,8 +33,10 @@ Note that the quality score AND uniqueness of your question will determine your 
 
 ## Recommended Methods    for Question Creation
 
-General Questions - 
- We recommend using reference material, such as books, wikipedia, encycopedieas etc. You may pick an area that interests you. Frame questions around various relevant and interesting facts found about any item/concept/place/thing of general relevance.   If you understand the underlying concept matter well, it is recommended that you ask questions that require a deep understanding of eg. an entire paragraph or concept, rather than a simple fact - your question might then qualify as a technical question, which could significantly boost your rewards!  Technical Questions -  Technical/Conceptual Questions - Leverage your expertise in a topic. Ask questions that are intricately tied to whatever you’ve specifically been working on, to have higher chances that your question is unique. You may also include ancillary questions that come to mind in your subject of expertise, even if it is not directly applicable to your work at the moment. 
+Level 1 - General Questions - 
+ We recommend using reference material, such as books, wikipedia, encycopedieas etc. You may pick an area that interests you. Frame questions around various relevant and interesting facts found about any item/concept/place/thing of general relevance.   If you understand the underlying concept matter well, it is recommended that you ask questions that require a deep understanding of eg. an entire paragraph or concept, rather than a simple fact - your question might then qualify as a high quality question, which could significantly boost your rewards!  
+
+Level 2 -   Technical/Conceptual Questions - Leverage your expertise in a topic. Ask questions that are intricately tied to whatever you’ve specifically been working on, to have higher chances that your question is unique. You may also include ancillary questions that come to mind in your subject of expertise, even if it is not directly applicable to your work at the moment. 
 
 You may also use various reference materials, such as white papers, scientific literature etc. to assist you in drafting queries. Note that the question should be legible, and be viewed as a useful question to ask, to an expert in the field. Avoid asking irrelevant questions that do not further understanding of the topic on hand.
 
@@ -58,4 +60,4 @@ Max supply will be capped at 100 Billion LUCI tokens. Out of this, 30 Billion wi
 
 Ask to earn rewards will taper, with “halving” of rewards occurring after every 10B tokens being issued.
 
-LUCI Credits will be utilised as the utility token to access inference from the LUCI model in the future. The price per query in LUCI terms will be determined by market forces of demand and supply - with faster answers/ better answers / premium services (long-form answer, conversations) commanding a higher price.
+LUCI Credits will be utilised as the utility token to access inference from the LUCI model in the future. The price per query in LUCI terms will be determined by market forces of demand and supply - with faster answers/ better answers / premium services (long-form answer, conversations) commanding a higher price. Have a look at the token economics section of the wiki, and our Whitepaper, for more info.
