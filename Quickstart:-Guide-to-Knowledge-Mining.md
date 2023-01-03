@@ -4,7 +4,7 @@ The key challenge in building an oracle AI is creating a comprehensive database 
 
 Anybody can utilise their knowledge/expertise/understanding of various domains, to ask unique, intelligent questions, and get paid in LUCI tokens. The process to begin earning is outlined at a high level here, please also make sure you refer to the question quality guide, and token economics guides to better understand this process!
 
-Note: Information Mining is now LIVE, as of 11:00 pm GMT, January 3, 2022.
+**Note: Information Mining is now LIVE, as of 11:00 pm GMT, January 3, 2022.**
 
 1. Make sure you have MetaMask installed in your browser (Chrome, Brave, Firefox etc.) Switch metamask to polygon mainnet. 
 
