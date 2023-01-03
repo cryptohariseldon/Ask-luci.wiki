@@ -2,9 +2,7 @@ LUCI learns from each question that users ask. To reward users for their contrib
 
 ## Ask to earn model
 
-Unlike any other search engine, on LUCI you get rewarded with tokens for every question you ask!
-
-Enabling this is simple: Just open the website in a MetaMask enabled browser - it will automatically prompt you to connect your metamask wallet. That's it! You can now start asking questions, and they will count against your address for token earnings! 
+Enabling ask-to-earn on LUCI is simple: Just open the website (http://askluci.tech/qa) in a MetaMask enabled browser - it will automatically prompt you to connect your metamask wallet. That's it! You can now start asking questions, and they will count against your address for token earnings! 
 
 **Note: Information Mining is now LIVE, as of 11:00 pm GMT, January 3, 2022.**
 
