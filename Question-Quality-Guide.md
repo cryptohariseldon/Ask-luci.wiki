@@ -4,7 +4,7 @@ LUCI learns from each question that users ask. To reward users for their contrib
 
 Enabling ask-to-earn on LUCI is simple: Just open the website (http://askluci.tech/qa) in a MetaMask enabled browser - it will automatically prompt you to connect your metamask wallet. That's it! You can now start asking questions, and they will count against your address for token earnings! 
 
-The payout in LUCI Tokens will arrive automatically in your wallet every 24 hours. You can view the tokens in your Metamask wallet by selecting "Add token" -> "0x215eC82A653579dEc617e69E751cd4dD8c9c79D6" (on polygon mainnet)
+The payout in LUCI Tokens will arrive automatically in your wallet every 24 hours. You can view the tokens in your Metamask wallet by selecting "Add token" -> "0xA62E6D8a1A54Ae9fEa3bcC230C110915A26B7d0b" (on polygon mainnet)
 
 **Note: Information Mining is now LIVE, as of 11:00 pm GMT, January 3, 2022.**
 
