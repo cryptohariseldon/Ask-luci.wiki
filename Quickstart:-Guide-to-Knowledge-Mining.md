@@ -20,5 +20,5 @@ Note: You do not need to have any tokens/money in your wallet to earn from LUCI!
 
 6. Consult the question quality guide for suggestions on how best to draft questions to maximise your earning potential.
 
-7. That's it. Depending on the number of intelligent questions asked, the payout in LUCI Credits will arrive automatically in your wallet every 24 hours. You can view the tokens in your Metamask wallet by selecting "Add token" -> "0x215eC82A653579dEc617e69E751cd4dD8c9c79D6" These credits will carry the utility of being redeemable for premium LUCI assistant features in the future. They can also be sold on exchanges like sushiswap or quickswap.
+7. That's it. Depending on the number of intelligent questions asked, the payout in LUCI Credits will arrive automatically in your wallet every 24 hours. You can view the tokens in your Metamask wallet by selecting "Add token" -> "0xa62e6d8a1a54ae9fea3bcc230c110915a26b7d0b" These credits will carry the utility of being redeemable for premium LUCI assistant features in the future. They can also be sold on exchanges like sushiswap or quickswap.
 
